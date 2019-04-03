@@ -26,8 +26,11 @@ Here is a potential work flow:
 
 `git commit -am 'Add feature X. Fix bug in function y. Closes #99'`
 
-7. Push to the remote an make Pull Request. You can assign someone to review the pull request.
+7. Push to the remote
+
 `git push origin name_describing_change`
+
+8. Make Pull Request. You can assign someone to review the pull request. It is a good idea to briefly describe the changes in the comment, maybe also including some code illustrating the new feature. 
 
 ## NEWS file
 
