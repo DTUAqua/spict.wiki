@@ -27,6 +27,12 @@ Here is a potential work flow:
 `git commit -am 'Add feature X. Fix bug in function y. Closes #99'`
 
 7. Push to the remote an make Pull Request. You can assign someone to review the pull request.
+`git push origin name_describing_change`
+
+## NEWS file
+
+With every version change the NEWS file should be updated. The changes should be added in the top of the file.
+
 
 ## Writing *testmore* tests
 
