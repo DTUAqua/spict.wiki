@@ -36,6 +36,9 @@ Here is a potential work flow:
 
 With every version change the NEWS file should be updated. The changes should be added in the top of the file.
 
+## Updating the vignettes
+
+Use `make vignette`.
 
 ## Writing *testmore* tests
 
