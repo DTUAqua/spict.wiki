@@ -1,5 +1,9 @@
 ## Common issues with SPiCT and frequently asked questions	 
 
+###  Problem installing spict in Windows 
+
+If installing spict using remotes::install_github("DTUAqua/spict/spict") fails, there is a binary zip file for each release. You can find the latest release here: [here](https://github.com/DTUAqua/spict/releases/latest)
+
 ### Warning when loading spict 
 
 If there is a mismatch between the installed version of TMB and MATRIX, there is a warning when loading spict that should not be ignored. The warning looks like this:  
