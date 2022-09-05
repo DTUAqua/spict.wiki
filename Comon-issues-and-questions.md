@@ -2,7 +2,7 @@
 
 ###  Problem installing spict in Windows 
 
-If installing spict using remotes::install_github("DTUAqua/spict/spict") fails, there is a binary zip file for each release. You can find the latest release here: [here](https://github.com/DTUAqua/spict/releases/latest)
+If installing spict using `remotes::install_github("DTUAqua/spict/spict")` fails, there is a binary zip file for each release, e.g. _spict_1.3.6.zip_. You can find the latest release here: [here](https://github.com/DTUAqua/spict/releases/latest)
 
 ### Warning when loading spict 
 
